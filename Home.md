@@ -1,6 +1,6 @@
 # Android App Profiler
 
-![screenshot](/Images/screenshot.png)
+![screenshot](https://github.com/OrangeJxC/AndroidAppProfiler/blob/main/Images/screenshot.png)
 <br/>
 <br/>
 <br/>
