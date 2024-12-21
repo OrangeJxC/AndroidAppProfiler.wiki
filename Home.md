@@ -9,7 +9,7 @@ AppProfiler是一个类似于Perfdog的Android App性能跟踪工具， 用来�
 <br/>
 <p>收集的的数据:</p>
 
-![screenshot](/Images/cd.jpg)
+![screenshot](https://github.com/OrangeJxC/AndroidAppProfiler/blob/main/Images/cd.jpg)
 
 
 
@@ -21,16 +21,16 @@ AppProfiler是一个类似于Perfdog的Android App性能跟踪工具， 用来�
 3. 打开Android设备的[开发者选项](https://developer.android.com/studio/debug/dev-options?hl=zh-cn)，在开发者选项中打开调试模式, 通过USB线将设备连接到PC, 或使用[无线调试模式](https://cloud.tencent.com/developer/article/1809910)
 4. 在AppProfiler中选择对应的设备和要跟踪的App, 点击开始按钮就开始跟踪数据了。
  
-   ![](/Images/o1.jpg)
+   ![](https://github.com/OrangeJxC/AndroidAppProfiler/blob/main/Images/o1.jpg)
    
 5. 在跟踪过程中可以点击暂停或停止按钮来暂停或停止当前的跟踪。
  
-     ![](/Images/o5.jpg)
+     ![](https://github.com/OrangeJxC/AndroidAppProfiler/blob/main/Images/o5.jpg)
    
 6. 停止跟踪之后会显示当前跟踪部分数据的平均、最大、最小值。
 7. 停止跟踪之后，曲线图的下方会显示一个当前曲线的缩略图，它是一个滚动条，点击或拖拽半透明区域就可以滚动曲线图。
  
-    ![](/Images/o6.jpg)
+    ![](https://github.com/OrangeJxC/AndroidAppProfiler/blob/main/Images/o6.jpg)
 
 8. 鼠标移动到曲线图范围内会显示鼠标相近的这一秒的数据。
    
@@ -53,20 +53,20 @@ AppProfiler是一个类似于Perfdog的Android App性能跟踪工具， 用来�
 3. 在跟踪时会检查该App是否运行，若没有运行的则会启动该App，若要持续在悬浮窗显示数据需要Android保持亮屏状态。
 4. App启动之后只会显示一个悬浮窗口，没有别的界面。悬浮窗口会同步显示当前收集的部分数据。
 
-    ![](/Images/f1.jpg)
+    ![](https://github.com/OrangeJxC/AndroidAppProfiler/blob/main/Images/f1.jpg)
 
 5. 点击悬浮窗右上角的按钮可以设置要显示哪些些数据。
 
-    ![](/Images/fw2.jpg)
+    ![](https://github.com/OrangeJxC/AndroidAppProfiler/blob/main/Images/fw2.jpg)
 
 6. 悬浮窗至少保留显示当前FPS的数据。
 
-    ![](/Images/fw3.jpg)
+    ![](https://github.com/OrangeJxC/AndroidAppProfiler/blob/main/Images/fw3.jpg)
 7. 关闭悬浮窗或退出应用
    <br/>
    为了防止误触，悬浮窗上没有关闭按钮。正常情况下关闭PC端应用会退出该App。若没有退出可以点击App通知上的停止按钮来退出应用，或在多任务界面结束该App运行。
 
-    ![](/Images/n1.jpg)
+    ![](https://github.com/OrangeJxC/AndroidAppProfiler/blob/main/Images/n1.jpg)
 
 ## 注意事项
 
